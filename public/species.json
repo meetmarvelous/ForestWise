@@ -1,0 +1,315 @@
+[
+  {
+    "id": "oak-english",
+    "commonName": "English Oak",
+    "scientificName": "Quercus robur",
+    "description": "A large deciduous tree native to most of Europe.",
+    "requirements": {
+      "ph": {
+        "min": 4.5,
+        "max": 7.5
+      },
+      "rainfall": {
+        "min": 600,
+        "max": 1200
+      },
+      "temperature": {
+        "min": -5,
+        "max": 25
+      },
+      "soilTexture": [
+        "loam",
+        "clay"
+      ]
+    },
+    "plantingGuide": "Plant in deep, well-drained soil. Requires full sun.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Quercus_robur.jpg/800px-Quercus_robur.jpg"
+  },
+  {
+    "id": "pine-scots",
+    "commonName": "Scots Pine",
+    "scientificName": "Pinus sylvestris",
+    "description": "A coniferous tree native to Eurasia.",
+    "requirements": {
+      "ph": {
+        "min": 4.0,
+        "max": 6.5
+      },
+      "rainfall": {
+        "min": 400,
+        "max": 1000
+      },
+      "temperature": {
+        "min": -20,
+        "max": 20
+      },
+      "soilTexture": [
+        "sandy",
+        "loam"
+      ]
+    },
+    "plantingGuide": "Tolerates poor soils. Plant in full sun.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Pinus_sylvestris_01.jpg/800px-Pinus_sylvestris_01.jpg"
+  },
+  {
+    "id": "maple-sugar",
+    "commonName": "Sugar Maple",
+    "scientificName": "Acer saccharum",
+    "description": "A deciduous tree native to eastern North America.",
+    "requirements": {
+      "ph": {
+        "min": 5.5,
+        "max": 7.3
+      },
+      "rainfall": {
+        "min": 800,
+        "max": 1500
+      },
+      "temperature": {
+        "min": -10,
+        "max": 25
+      },
+      "soilTexture": [
+        "loam",
+        "silt"
+      ]
+    },
+    "plantingGuide": "Prefers deep, well-drained soil. Shade tolerant when young.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Acer_saccharum_1-jgreenlee.jpg/800px-Acer_saccharum_1-jgreenlee.jpg"
+  },
+  {
+    "id": "acacia-koa",
+    "commonName": "Koa",
+    "scientificName": "Acacia koa",
+    "description": "A species of flowering tree in the pea family, endemic to Hawaii.",
+    "requirements": {
+      "ph": {
+        "min": 5.0,
+        "max": 7.0
+      },
+      "rainfall": {
+        "min": 1000,
+        "max": 3000
+      },
+      "temperature": {
+        "min": 15,
+        "max": 30
+      },
+      "soilTexture": [
+        "volcanic",
+        "loam"
+      ]
+    },
+    "plantingGuide": "Requires well-drained soil and full sun. Nitrogen fixer.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Starr_010820-0001_Acacia_koa.jpg/800px-Starr_010820-0001_Acacia_koa.jpg"
+  },
+  {
+    "id": "baobab",
+    "commonName": "African Baobab",
+    "scientificName": "Adansonia digitata",
+    "description": "The most widespread tree species of the genus Adansonia, the baobabs.",
+    "requirements": {
+      "ph": {
+        "min": 6.0,
+        "max": 7.5
+      },
+      "rainfall": {
+        "min": 200,
+        "max": 800
+      },
+      "temperature": {
+        "min": 20,
+        "max": 40
+      },
+      "soilTexture": [
+        "sandy",
+        "loam"
+      ]
+    },
+    "plantingGuide": "Extremely drought tolerant. Plant in well-drained soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Adansonia_digitata.jpg/800px-Adansonia_digitata.jpg"
+  },
+  {
+    "id": "eucalyptus-globulus",
+    "commonName": "Tasmanian Blue Gum",
+    "scientificName": "Eucalyptus globulus",
+    "description": "A tall, evergreen tree native to Australia.",
+    "requirements": {
+      "ph": {
+        "min": 5.5,
+        "max": 7.0
+      },
+      "rainfall": {
+        "min": 600,
+        "max": 1400
+      },
+      "temperature": {
+        "min": 5,
+        "max": 30
+      },
+      "soilTexture": [
+        "loam",
+        "sandy"
+      ]
+    },
+    "plantingGuide": "Fast growing. Needs well-drained soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Eucalyptus_globulus_flowers.jpg/800px-Eucalyptus_globulus_flowers.jpg"
+  },
+  {
+    "id": "teak",
+    "commonName": "Teak",
+    "scientificName": "Tectona grandis",
+    "description": "A tropical hardwood tree species in the family Lamiaceae.",
+    "requirements": {
+      "ph": {
+        "min": 6.5,
+        "max": 7.5
+      },
+      "rainfall": {
+        "min": 1200,
+        "max": 2500
+      },
+      "temperature": {
+        "min": 20,
+        "max": 35
+      },
+      "soilTexture": [
+        "loam",
+        "clay"
+      ]
+    },
+    "plantingGuide": "Requires moist, deep, and well-drained soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tectona_grandis_Kolkata.jpg/800px-Tectona_grandis_Kolkata.jpg"
+  },
+  {
+    "id": "douglas-fir",
+    "commonName": "Douglas Fir",
+    "scientificName": "Pseudotsuga menziesii",
+    "description": "An evergreen conifer species native to western North America.",
+    "requirements": {
+      "ph": {
+        "min": 5.0,
+        "max": 6.5
+      },
+      "rainfall": {
+        "min": 600,
+        "max": 3000
+      },
+      "temperature": {
+        "min": -15,
+        "max": 25
+      },
+      "soilTexture": [
+        "loam",
+        "sandy"
+      ]
+    },
+    "plantingGuide": "Prefers acidic, well-drained soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Pseudotsuga_menziesii_28258.JPG/800px-Pseudotsuga_menziesii_28258.JPG"
+  },
+  {
+    "id": "rubber-tree",
+    "commonName": "Rubber Tree",
+    "scientificName": "Hevea brasiliensis",
+    "description": "A flowering plant belonging to the spurge family Euphorbiaceae.",
+    "requirements": {
+      "ph": {
+        "min": 4.5,
+        "max": 6.0
+      },
+      "rainfall": {
+        "min": 1500,
+        "max": 3000
+      },
+      "temperature": {
+        "min": 22,
+        "max": 32
+      },
+      "soilTexture": [
+        "loam",
+        "clay"
+      ]
+    },
+    "plantingGuide": "Requires tropical climate and consistent rainfall.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Hevea_brasiliensis_003.JPG/800px-Hevea_brasiliensis_003.JPG"
+  },
+  {
+    "id": "olive",
+    "commonName": "Olive Tree",
+    "scientificName": "Olea europaea",
+    "description": "A small tree in the family Oleaceae, found in the Mediterranean Basin.",
+    "requirements": {
+      "ph": {
+        "min": 5.5,
+        "max": 8.5
+      },
+      "rainfall": {
+        "min": 200,
+        "max": 800
+      },
+      "temperature": {
+        "min": 10,
+        "max": 35
+      },
+      "soilTexture": [
+        "sandy",
+        "loam",
+        "rocky"
+      ]
+    },
+    "plantingGuide": "Drought tolerant. Needs full sun and well-drained soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Olive_tree_in_Corfu.jpg/800px-Olive_tree_in_Corfu.jpg"
+  },
+  {
+    "id": "mahogany",
+    "commonName": "Mahogany",
+    "scientificName": "Swietenia macrophylla",
+    "description": "A species of plant in the Meliaceae family.",
+    "requirements": {
+      "ph": {
+        "min": 6.0,
+        "max": 7.5
+      },
+      "rainfall": {
+        "min": 1500,
+        "max": 2500
+      },
+      "temperature": {
+        "min": 24,
+        "max": 35
+      },
+      "soilTexture": [
+        "loam",
+        "clay"
+      ]
+    },
+    "plantingGuide": "Tropical species. Needs rich, deep soil.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Swietenia_macrophylla_leaves.jpg/800px-Swietenia_macrophylla_leaves.jpg"
+  },
+  {
+    "id": "date-palm",
+    "commonName": "Date Palm",
+    "scientificName": "Phoenix dactylifera",
+    "description": "A flowering plant species in the palm family, Arecaceae.",
+    "requirements": {
+      "ph": {
+        "min": 7.0,
+        "max": 8.5
+      },
+      "rainfall": {
+        "min": 50,
+        "max": 300
+      },
+      "temperature": {
+        "min": 20,
+        "max": 45
+      },
+      "soilTexture": [
+        "sandy",
+        "loam"
+      ]
+    },
+    "plantingGuide": "Desert species. Requires high heat and low humidity.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Phoenix_dactylifera_01.jpg/800px-Phoenix_dactylifera_01.jpg"
+  }
+]
